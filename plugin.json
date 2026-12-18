@@ -1,0 +1,17 @@
+{
+  "name": "sec-email-phishing-dmarc-bimi",
+  "displayName": "Domain Spoofing Defense with SPF, DKIM, DMARC, and BIMI (Chống giả mạo tên miền Email với SPF, DKIM, DMARC và BIMI)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-email-phishing-dmarc-bimi",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Domain Spoofing Defense with SPF, DKIM, DMARC, and BIMI | Chống giả mạo tên miền Email với SPF, DKIM, DMARC và BIMI - Cấu hình và kiểm toán bản ghi DNS SPF, DKIM",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-email-phishing-dmarc-bimi (Chống giả mạo tên miền Email với SPF, DKIM, DMARC và BIMI) to my current task",
+    "Validate inputs and checklist for sec-email-phishing-dmarc-bimi"
+  ]
+}
